@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#13233F"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#grid)"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="92" fill="#5EEAD4" font-size="18" font-weight="600" letter-spacing="3">KAYRON LABS</text>
+    <text x="72" y="168" fill="#FFFFFF" font-size="64" font-weight="700">EKS</text>
+    <text x="72" y="212" fill="#CBD5E1" font-size="28" font-weight="500">Eğitim Koordinasyon Sistemi</text>
+    <text x="72" y="258" fill="#94A3B8" font-size="20">School management SaaS for Turkish K-12 schools</text>
+  </g>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+    <g transform="translate(860,96)">
+      <rect width="340" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.06" stroke="#5EEAD4" stroke-opacity="0.35"/>
+      <text x="20" y="28" fill="#E2E8F0">Mobile · React Native + Expo</text>
+    </g>
+    <g transform="translate(860,152)">
+      <rect width="340" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.06" stroke="#5EEAD4" stroke-opacity="0.35"/>
+      <text x="20" y="28" fill="#E2E8F0">Web + Admin · React + Vite</text>
+    </g>
+    <g transform="translate(860,208)">
+      <rect width="340" height="44" rx="10" fill="#FFFFFF" fill-opacity="0.06" stroke="#5EEAD4" stroke-opacity="0.35"/>
+      <text x="20" y="28" fill="#E2E8F0">Backend · Go + PostgreSQL</text>
+    </g>
+    <path d="M820 118 V230 M820 118 H860 M820 174 H860 M820 230 H860" stroke="#5EEAD4" stroke-opacity="0.5" fill="none" stroke-width="2"/>
+  </g>
+</svg>
