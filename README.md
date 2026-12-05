@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="EKS — Eğitim Koordinasyon Sistemi" width="100%"></p>
+
 # EKS — Eğitim Koordinasyon Sistemi
 
 **A school management SaaS for the Turkish K-12 market.**
